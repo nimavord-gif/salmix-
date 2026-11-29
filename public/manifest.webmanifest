@@ -1,0 +1,20 @@
+{
+  "name": "سالمیکس | SALMIX",
+  "short_name": "SALMIX",
+  "description": "اپلیکیشن ثبت سفارش خدمات هوش مصنوعی سالمیکس بدون نیاز به سرور",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f19",
+  "theme_color": "#0b0f19",
+  "dir": "rtl",
+  "lang": "fa",
+  "icons": [
+    {
+      "src": "/salmix-logo.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
